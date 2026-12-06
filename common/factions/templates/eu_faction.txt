@@ -1,0 +1,14 @@
+faction_template_eu = {
+	name = EU_FACTION_NAME
+	manifest = faction_manifest_strength_in_unity
+	icon = GFX_faction_logo_generic
+
+	goals = {
+		faction_goal_a_military_base
+	}
+
+	default_rules = {
+		joining_rule_non_fascist
+		joining_rule_has_no_offensive_war
+	}
+}

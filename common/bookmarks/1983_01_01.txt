@@ -1,0 +1,33 @@
+bookmarks = {
+	bookmark = {
+		name = "EU_1983_BOOKMARK_NAME"
+		desc = "EU_1983_BOOKMARK_DESC"
+		date = 1983.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "EUR"
+		default = yes
+
+		filters = { continent }
+
+		"USA" = {
+			history = "EU_1983_USA_DESC"
+			ideology = democratic
+		}
+		"JAP" = {
+			history = "EU_1983_JAP_DESC"
+			ideology = democratic
+		}
+		"SOV" = {
+			history = "EU_1983_SOV_DESC"
+			ideology = communism
+		}
+		"GER" = {
+			history = "EU_1983_GER_DESC"
+			ideology = democratic
+		}
+		"EUR" = {
+			history = "EU_1983_EU_DESC"
+			ideology = democratic
+		}
+	}
+}

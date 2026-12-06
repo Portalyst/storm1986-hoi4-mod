@@ -1,0 +1,37 @@
+# TODO: столицу и OOB уточнить после распределения территорий
+capital = 16 # Paris / Ile-de-France
+
+# Временно: демократия. Точные выборы/популярности уточним отдельно.
+set_politics = {
+	ruling_party = democratic
+	elections_allowed = yes
+	last_election = "1979.6.7"
+	election_frequency = 60
+}
+
+set_popularities = {
+	democratic = 88
+	neutrality = 7
+	communism = 3
+	fascism = 2
+}
+
+# Старт: 5 держав, врагов на карте нет.
+# Армии, технологии и экономика — следующий этап.
+
+create_faction_from_template = faction_template_eu
+
+# Правитель: Леон Блюм
+recruit_character = FRA_leon_blum
+add_country_leader_role = {
+	character = FRA_leon_blum
+	promote_leader = yes
+	country_leader = {
+		expire = "1999.1.1.1"
+		ideology = socialism
+		traits = {
+			reluctant_interventionist
+			stout_defender
+		}
+	}
+}
