@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_GER_adler"
+		texturefile = "gfx/leaders/GER/portrait_GER_adler.dds"
+	}
+}

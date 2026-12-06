@@ -1,0 +1,16 @@
+characters = {
+	GER_adler = {
+		name = GER_adler
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_GER_adler"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "9999.1.1.1"
+			traits = { }
+			id = -1
+		}
+	}
+}
