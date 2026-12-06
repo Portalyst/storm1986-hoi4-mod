@@ -4,6 +4,6 @@ tags={
 	"Gameplay"
 	"National Focuses"
 }
-name="European Unity [WIP]"
+name="Storm 1986 [WIP]"
 supported_version="1.19.*"
-path="/home/portalyst/.local/share/Paradox Interactive/Hearts of Iron IV/mod/European Union"
+path="/home/portalyst/.local/share/Paradox Interactive/Hearts of Iron IV/mod/storm1986-hoi4-mod"
