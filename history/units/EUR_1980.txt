@@ -1,0 +1,623 @@
+##### 1980 EUR OOB #####
+# Border divisions: 1 infantry per non-demilitarized land border province.
+# The GER border is a demilitarized zone, so no divisions are stationed there.
+# Port guards: infantry divisions in Spain, France and the UK.
+
+division_template = {
+	name = "Division d'Infanterie"
+	division_names_group = EUR_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 2 }
+	}
+
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Division de Cavalerie"
+	division_names_group = EUR_CAV_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 1 }
+	}
+}
+
+units = {
+
+	# State 110 (STATE_110) - border with SWE
+	division = {
+		location = 3007
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11151
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 143 (STATE_143) - border with SWE
+	division = {
+		location = 115
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3098
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3183
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6038
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9069
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11118
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11173
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 144 (STATE_144) - border with SWE
+	division = {
+		location = 192
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3034
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3132
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3145
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6214
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9126
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 291 (STATE_291) - border with SOV
+	division = {
+		location = 12855
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 332 (STATE_332) - border with USA
+	division = {
+		location = 1426
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1785
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4720
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4787
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 13165
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 538 (STATE_538) - border with JAP
+	division = {
+		location = 7219
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 8048
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10071
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 549 (STATE_549) - border with JAP
+	division = {
+		location = 10851
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12744
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 658 (STATE_658) - border with JAP
+	division = {
+		location = 2048
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7960
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10904
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 676 (STATE_676) - border with SOV
+	division = {
+		location = 5014
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6826
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10793
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10811
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 677 (STATE_677) - border with SOV
+	division = {
+		location = 7671
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12473
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 678 (STATE_678) - border with JAP
+	division = {
+		location = 8118
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12740
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 680 (STATE_680) - border with SOV
+	division = {
+		location = 1549
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1578
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1634
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6883
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 718 (STATE_718) - border with JAP
+	division = {
+		location = 1950
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 2034
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 2154
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6027
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12847
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 772 (STATE_772) - border with JAP
+	division = {
+		location = 8193
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12975
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 796 (STATE_796) - border with JAP
+	division = {
+		location = 2115
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 799 (STATE_799) - border with SOV
+	division = {
+		location = 12029
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 856 (STATE_856) - border with JAP
+	division = {
+		location = 8073
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 858 (STATE_858) - border with JAP
+	division = {
+		location = 5006
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 8030
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12768
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 883 (STATE_883) - border with JAP
+	division = {
+		location = 2003
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 2088
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 885 (STATE_885) - border with JAP
+	division = {
+		location = 7996
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10908
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 886 (STATE_886) - border with JAP
+	division = {
+		location = 4918
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12862
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12887
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 920 (STATE_920) - border with SWE
+	division = {
+		location = 10
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 133
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 179
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3105
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3136
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 923 (STATE_923) - border with SWE
+	division = {
+		location = 173
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6111
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9208
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 924 (STATE_924) - border with SOV, SWE
+	division = {
+		location = 3058
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3082
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6107
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6130
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 925 (STATE_925) - border with SOV
+	division = {
+		location = 6092
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9064
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9116
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9128
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9191
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11104
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11169
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 1011 (STATE_1011) - border with SOV
+	division = {
+		location = 78
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 2089
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12726
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 1021 (STATE_1021) - border with JAP
+	division = {
+		location = 12299
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# State 1065 (STATE_1065) - border with JAP
+	division = {
+		location = 13408
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# Port guards - Spain
+	# Barcelona
+	division = {
+		location = 9764
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Valencia
+	division = {
+		location = 6906
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Cartagena (Murcia)
+	division = {
+		location = 10024
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Cadiz
+	division = {
+		location = 1048
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Bilbao
+	division = {
+		location = 740
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# Port guards - France
+	# Lorient
+	division = {
+		location = 6536
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Le Havre
+	division = {
+		location = 9434
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Bordeaux
+	division = {
+		location = 9737
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Marseille
+	division = {
+		location = 11834
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Toulon
+	division = {
+		location = 911
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Dunkerque
+	division = {
+		location = 575
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+
+	# Port guards - UK
+	# Dover
+	division = {
+		location = 3501
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Portsmouth
+	division = {
+		location = 9458
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Liverpool
+	division = {
+		location = 6384
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Rosyth
+	division = {
+		location = 6300
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+	# Plymouth
+	division = {
+		location = 540
+		division_template = "Division d'Infanterie"
+		start_experience_factor = 0.3
+	}
+}

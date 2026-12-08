@@ -104,11 +104,6 @@ units = {
 
     division = {
         location = 6287
-		division_template = "Kavallerie-Brigade"
-		start_experience_factor = 0.3
-    }
-    division = {
-        location = 6287
 		division_template = "Infanterie-Division"
 		start_experience_factor = 0.3
     }
@@ -178,11 +173,6 @@ units = {
 		start_experience_factor = 0.3
     }
     division = {
-        location = 6580
-		division_template = "Kavallerie-Brigade"
-		start_experience_factor = 0.3
-    }
-    division = {
         location = 9494
 		division_template = "Infanterie-Division"
 		start_experience_factor = 0.3
@@ -195,11 +185,6 @@ units = {
     division = {
         location = 11536
 		division_template = "Infanterie-Division"
-		start_experience_factor = 0.3
-    }
-    division = {
-        location = 9563
-		division_template = "Kavallerie-Brigade"
 		start_experience_factor = 0.3
     }
     division = {
@@ -308,11 +293,6 @@ units = {
 		start_experience_factor = 0.3
     }
     division = {
-        location = 11385
-		division_template = "Kavallerie-Brigade"
-		start_experience_factor = 0.3
-    }
-    division = {
         location = 402
 		division_template = "Infanterie-Division"
 		start_experience_factor = 0.3
@@ -376,11 +356,6 @@ units = {
     division = {
         location = 6761
 		division_template = "Infanterie-Division"
-		start_experience_factor = 0.3
-    }
-    division = {
-        location = 6584
-		division_template = "Kavallerie-Brigade"
 		start_experience_factor = 0.3
     }
     division = {
@@ -436,10 +411,335 @@ units = {
 		division_template = "Kavallerie-Brigade"
 		start_experience_factor = 0.3
     }
+    # EU border
     division = {
-        location = 6895
-		division_template = "Kavallerie-Brigade"
-		start_experience_factor = 0.3
+        location = 6583
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
     }
-
+    division = {
+        location = 6583
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 13375
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6241
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6336
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 8622
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9363
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6675
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 563
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3558
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3558
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9575
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11435
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11470
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11531
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 13126
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3444
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3547
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9522
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9522
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6913
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9809
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9809
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 974
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3833
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6886
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9633
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9633
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 611
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6635
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6780
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6788
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9738
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11570
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11721
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11891
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11891
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 607
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6661
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6661
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9584
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11587
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11587
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 782
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3773
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3976
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6985
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9924
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9791
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9930
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6857
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6857
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9818
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 9849
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6678
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6678
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6680
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6680
+        division_template = "Kavallerie-Brigade"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 833
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 867
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11856
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3530
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 3679
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6542
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 6712
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
+    division = {
+        location = 11640
+        division_template = "Infanterie-Division"
+        start_experience_factor = 0.3
+    }
 }

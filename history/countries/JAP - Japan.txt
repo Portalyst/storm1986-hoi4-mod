@@ -635,15 +635,15 @@ set_autonomy = {
 
 # Setup Politics 
 set_politics = {
-	ruling_party = neutrality
-	last_election = "1936.1.1"
+	ruling_party = democratic
+	last_election = "1979.10.7"
 	election_frequency = 48
 	elections_allowed = yes
 }
 set_popularities = {
-	fascism = 35
-	neutrality = 40
-	democratic = 23
+	democratic = 80
+	neutrality = 15
+	fascism = 3
 	communism = 2
 }
 
@@ -900,16 +900,16 @@ add_ideas = {
 
 	# Setup Politics 
 	set_politics = {
-		ruling_party = neutrality
-		last_election = "1938.1.1"
+		ruling_party = democratic
+		last_election = "1979.10.7"
 		election_frequency = 48
 		elections_allowed = yes
 	}
 	set_popularities = {
-		fascism = 45
-		neutrality = 45
-		democratic = 10
-		communism = 0
+		democratic = 80
+		neutrality = 15
+		fascism = 3
+		communism = 2
 	}
 
 	set_autonomy = {
@@ -2420,4 +2420,26 @@ create_equipment_variant = {
 		}
 	}	
 }
-	
+
+1980.1.1 = {
+	# 1980 scenario setup
+	set_oob = "JAP_1980"
+	set_politics = {
+		ruling_party = democratic
+		last_election = "1979.10.7"
+		election_frequency = 48
+		elections_allowed = yes
+	}
+	set_popularities = {
+		democratic = 80
+		neutrality = 15
+		fascism = 3
+		communism = 2
+	}
+	USA = {
+		set_autonomy = {
+			target = JAP
+			autonomous_state = autonomy_puppet
+		}
+	}
+}

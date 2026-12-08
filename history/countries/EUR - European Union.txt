@@ -35,3 +35,7 @@ add_country_leader_role = {
 		}
 	}
 }
+
+1980.1.1 = {
+	set_oob = "EUR_1980"
+}

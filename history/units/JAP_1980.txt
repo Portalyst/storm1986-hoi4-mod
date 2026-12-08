@@ -1,0 +1,822 @@
+##### 1980 JAP Border OOB #####
+# Basic infantry and cavalry divisions deployed along the land border.
+# 1 infantry per border province; a few random cavalry divisions remain on the SOV border.
+
+division_template = {
+	name = "Hohei Shidan"
+	division_names_group = JAP_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 2 }
+	}
+
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Kihei Shidan"
+	division_names_group = JAP_CAV_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Keibitai"
+	division_names_group = JAP_GAR_01
+	# Port guard: 3 infantry battalions + engineer support company
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	# State 293 (STATE_293) - border with EUR
+	division = {
+		location = 1920
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4924
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 294 (STATE_294) - border with EUR
+	division = {
+		location = 4993
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 295 (STATE_295) - border with EUR
+	division = {
+		location = 5117
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10968
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12775
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12925
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 13365
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 13370
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 322 (STATE_322) - border with SOV
+	division = {
+		location = 5011
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 8068
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 409 (STATE_409) - border with SOV
+	division = {
+		location = 1343
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3963
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4841
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7249
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7266
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7868
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12136
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12189
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12189
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 441 (STATE_441) - border with SOV
+	division = {
+		location = 5042
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 442 (STATE_442) - border with SOV
+	division = {
+		location = 4558
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12717
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12717
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12763
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 444 (STATE_444) - border with SOV
+	division = {
+		location = 5043
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12761
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12774
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 548 (STATE_548) - border with EUR
+	division = {
+		location = 7133
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 550 (STATE_550) - border with EUR
+	division = {
+		location = 5017
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 5047
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12723
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 13251
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 604 (STATE_604) - border with SOV
+	division = {
+		location = 4914
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4914
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 8037
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 612 (STATE_612) - border with SOV
+	division = {
+		location = 1551
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1796
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1796
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1811
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1871
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4222
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4555
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12448
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 621 (STATE_621) - border with SOV
+	division = {
+		location = 10629
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12609
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12880
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 637 (STATE_637) - border with SOV
+	division = {
+		location = 1823
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 659 (STATE_659) - border with EUR
+	division = {
+		location = 4976
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12894
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 714 (STATE_714) - border with SOV
+	division = {
+		location = 1502
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1693
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1732
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7832
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7832
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7848
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10368
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10675
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10698
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12548
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 717 (STATE_717) - border with SOV
+	division = {
+		location = 4551
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10521
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10521
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 755 (STATE_755) - border with SOV
+	division = {
+		location = 7997
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10865
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10865
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12890
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12890
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 756 (STATE_756) - border with SOV
+	division = {
+		location = 1778
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12596
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12820
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 758 (STATE_758) - border with SOV
+	division = {
+		location = 12801
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 761 (STATE_761) - border with SOV
+	division = {
+		location = 4745
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4745
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7697
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7743
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10541
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10612
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10638
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10638
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12537
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12537
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12690
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 787 (STATE_787) - border with SOV
+	division = {
+		location = 2084
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10821
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 839 (STATE_839) - border with EUR
+	division = {
+		location = 2009
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 840 (STATE_840) - border with EUR
+	division = {
+		location = 4954
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 841 (STATE_841) - border with EUR
+	division = {
+		location = 1984
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 2040
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 884 (STATE_884) - border with EUR
+	division = {
+		location = 2096
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10877
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12800
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 888 (STATE_888) - border with EUR
+	division = {
+		location = 8016
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10858
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 890 (STATE_890) - border with EUR
+	division = {
+		location = 1181
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10766
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12783
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 987 (STATE_987) - border with SOV
+	division = {
+		location = 1978
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4998
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7975
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7975
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 988 (STATE_988) - border with SOV
+	division = {
+		location = 5075
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 5105
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 5105
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 8013
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 8044
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 1015 (STATE_1015) - border with EUR
+	division = {
+		location = 2018
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 5049
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 1016 (STATE_1016) - border with EUR
+	division = {
+		location = 2059
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 1040 (STATE_1040) - border with SOV
+	division = {
+		location = 4783
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7727
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7803
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7803
+		division_template = "Kihei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10899
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 1043 (STATE_1043) - border with SOV
+	division = {
+		location = 12331
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	# State 1060 (STATE_1060) - border with EUR
+	division = {
+		location = 13376
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 1061 (STATE_1061) - border with EUR
+	division = {
+		location = 1291
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7342
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# State 1064 (STATE_1064) - border with EUR
+	division = {
+		location = 12215
+		division_template = "Hohei Shidan"
+		start_experience_factor = 0.3
+	}
+
+	# Port guards - Japan
+	# Yokohama
+	division = {
+		location = 9998
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Nagasaki
+	division = {
+		location = 9950
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Maizuru
+	division = {
+		location = 1136
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Mutsu
+	division = {
+		location = 9859
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Naha (Okinawa)
+	division = {
+		location = 11932
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+
+	# Port guards - Indonesia
+	# Batavia
+	division = {
+		location = 7381
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Surabaya
+	division = {
+		location = 13403
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Medan
+	division = {
+		location = 4652
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Makassar
+	division = {
+		location = 10263
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Pontianak
+	division = {
+		location = 4279
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Ternate
+	division = {
+		location = 7413
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+
+	# Port guards - Small islands
+	# Iwo Jima
+	division = {
+		location = 13025
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Saipan
+	division = {
+		location = 3995
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Palau
+	division = {
+		location = 4357
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Kwajalein
+	division = {
+		location = 13041
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Truk
+	division = {
+		location = 2489
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Guadalcanal
+	division = {
+		location = 1269
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+	# Rabaul
+	division = {
+		location = 7251
+		division_template = "Keibitai"
+		start_experience_factor = 0.3
+	}
+}

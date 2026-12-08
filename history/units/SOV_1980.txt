@@ -1,0 +1,770 @@
+##### 1980 Soviet Border OOB #####
+# Basic infantry and cavalry divisions deployed along the SOV land border.
+# Western/southern border provinces (GER/EUR/SWE): 1 infantry, with a few random cavalry divisions left.
+# Eastern border provinces (JAP): 1 infantry.
+
+division_template = {
+	name = "Strelkovaya Diviziya"
+	division_names_group = SOV_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 2 }
+	}
+
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Kavaleriyskaya Diviziya"
+	division_names_group = SOV_CAV_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 1 }
+	}
+}
+
+units = {
+
+	# State 78 (STATE_78) - border with GER
+	division = {
+		location = 565
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3407
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3577
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3707
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3724
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3724
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 80 (STATE_80) - border with GER
+	division = {
+		location = 577
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9548
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9548
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 89 (STATE_89) - border with GER
+	division = {
+		location = 3743
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6431
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6431
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6460
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9425
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 91 (STATE_91) - border with GER
+	division = {
+		location = 536
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9468
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 93 (STATE_93) - border with GER
+	division = {
+		location = 422
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11441
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 94 (STATE_94) - border with GER
+	division = {
+		location = 3392
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6546
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6546
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 97 (STATE_97) - border with GER
+	division = {
+		location = 290
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 400
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3254
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11274
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11329
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11357
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 148 (STATE_148) - border with EUR, SWE
+	division = {
+		location = 167
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 203
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 203
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3069
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3097
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3097
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3193
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 6061
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11115
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11125
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11125
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11130
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 188 (STATE_188) - border with GER
+	division = {
+		location = 3288
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 189 (STATE_189) - border with GER
+	division = {
+		location = 3337
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 344 (STATE_344) - border with EUR
+	division = {
+		location = 806
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3889
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9893
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 350 (STATE_350) - border with EUR
+	division = {
+		location = 9823
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11871
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11871
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12387
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12416
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12416
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 352 (STATE_352) - border with EUR
+	division = {
+		location = 1463
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7530
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7530
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12476
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 410 (STATE_410) - border with JAP
+	division = {
+		location = 2070
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4891
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10782
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12895
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 13082
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 413 (STATE_413) - border with EUR
+	division = {
+		location = 5005
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7953
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 419 (STATE_419) - border with EUR
+	division = {
+		location = 1822
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 421 (STATE_421) - border with EUR
+	division = {
+		location = 829
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10774
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 560 (STATE_560) - border with JAP
+	division = {
+		location = 3664
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4290
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10571
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12559
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 561 (STATE_561) - border with JAP
+	division = {
+		location = 7851
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10678
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12543
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12657
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 563 (STATE_563) - border with JAP
+	division = {
+		location = 4719
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10559
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12622
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 619 (STATE_619) - border with JAP
+	division = {
+		location = 5087
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 657 (STATE_657) - border with JAP
+	division = {
+		location = 4725
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4805
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7672
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7763
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 7801
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10655
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10722
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12192
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12263
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 722 (STATE_722) - border with EUR
+	division = {
+		location = 6183
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9140
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 9140
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11142
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 759 (STATE_759) - border with JAP
+	division = {
+		location = 1698
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 2074
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4947
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 760 (STATE_760) - border with JAP
+	division = {
+		location = 1838
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4843
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 766 (STATE_766) - border with GER
+	division = {
+		location = 3701
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3704
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 3704
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 797 (STATE_797) - border with GER
+	division = {
+		location = 9833
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 814 (STATE_814) - border with GER
+	division = {
+		location = 6407
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 11312
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 817 (STATE_817) - border with JAP
+	division = {
+		location = 1723
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1781
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1853
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4655
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4786
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10558
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10575
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10689
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12539
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 819 (STATE_819) - border with JAP
+	division = {
+		location = 1743
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4792
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4873
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12557
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12629
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 822 (STATE_822) - border with JAP
+	division = {
+		location = 4744
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 874 (STATE_874) - border with JAP
+	division = {
+		location = 10540
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 1001 (STATE_1001) - border with EUR
+	division = {
+		location = 4943
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 5098
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	# State 1005 (STATE_1005) - border with JAP
+	division = {
+		location = 7519
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10826
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12653
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 1006 (STATE_1006) - border with JAP
+	division = {
+		location = 5082
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 12831
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 1008 (STATE_1008) - border with JAP
+	division = {
+		location = 4949
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 5020
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 5064
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 8090
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 1009 (STATE_1009) - border with JAP
+	division = {
+		location = 2101
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	# State 1042 (STATE_1042) - border with JAP
+	division = {
+		location = 1943
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 1970
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 4973
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 8112
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10315
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+	division = {
+		location = 10911
+		division_template = "Strelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+}
