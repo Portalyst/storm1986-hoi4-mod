@@ -438,7 +438,7 @@ units = {
         start_experience_factor = 0.3
     }
     division = {
-        location = 8622
+        location = 6241
         division_template = "Infanterie-Division"
         start_experience_factor = 0.3
     }
@@ -488,7 +488,7 @@ units = {
         start_experience_factor = 0.3
     }
     division = {
-        location = 13126
+        location = 3679
         division_template = "Infanterie-Division"
         start_experience_factor = 0.3
     }

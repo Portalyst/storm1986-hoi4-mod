@@ -12,7 +12,7 @@ state = {
 
 		owner = EUR
 		add_core_of = COG
-
+		set_demilitarized_zone = yes
 		IF = {
 			limit = {
 				has_dlc = "Gotterdammerung"

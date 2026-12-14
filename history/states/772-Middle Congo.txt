@@ -13,7 +13,7 @@ state = {
 
 		owner = EUR
 		add_core_of = RCG
-
+		set_demilitarized_zone = yes
 		victory_points = {
 			8193 3 #Brazzaville
 		}

@@ -13,6 +13,7 @@ state = {
 		
 		owner = EUR
 		add_core_of = UAE
+		set_demilitarized_zone = yes
 
 		victory_points = {
 			7960 1 # Abu Dhabi

@@ -6,6 +6,7 @@ state = {
 	history = {
 		owner = EUR
 		add_core_of = SUD
+		set_demilitarized_zone = yes
 		buildings = {
 			infrastructure = 1
 		}
