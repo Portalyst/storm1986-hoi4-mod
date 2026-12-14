@@ -10,7 +10,7 @@ state = {
 
 	history = {
 
-		owner = EUR
+		owner = FRA
 		add_core_of = COG
 		set_demilitarized_zone = yes
 		IF = {

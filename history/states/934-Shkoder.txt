@@ -9,7 +9,7 @@ state = {
 	}
 
 	history = {
-		owner = EUR
+		owner = FRA
 		set_demilitarized_zone = yes
         victory_points = {
             9780 3 
@@ -20,8 +20,8 @@ state = {
 		}
 		add_core_of = ALB
 		1939.4.12 = {
-		    owner = EUR
-		    controller = EUR
+		    owner = FRA
+		    controller = FRA
 		    remove_claim_by = ITA
 		}
 

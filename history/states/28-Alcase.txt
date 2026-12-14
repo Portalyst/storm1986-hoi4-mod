@@ -11,7 +11,7 @@ state={
 	}
 
 	history={
-		owner = EUR
+		owner = FRA
 		set_demilitarized_zone = yes
 		add_dynamic_modifier = {
 			modifier = FRA_maginot_line_dynamic_modifier

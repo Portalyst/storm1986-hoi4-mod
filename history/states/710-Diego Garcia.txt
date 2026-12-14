@@ -6,7 +6,7 @@ state={
 	
 	history=
 	{
-		owner = EUR
+		owner = FRA
 		buildings = {
 			infrastructure = 2
 			13019 = {

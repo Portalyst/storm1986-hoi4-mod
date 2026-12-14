@@ -7,7 +7,7 @@ state={
 	state_category = rural
 
 	history={
-		owner = EUR
+		owner = FRA
 
 		victory_points = {
 			4111 5 # Damascus 

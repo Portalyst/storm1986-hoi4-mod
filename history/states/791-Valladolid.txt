@@ -6,7 +6,7 @@ state={
 		coal = 2 #initial distribution
 	}
 	history={
-		owner = EUR
+		owner = FRA
 		victory_points = {
 			11825 3 
 		}

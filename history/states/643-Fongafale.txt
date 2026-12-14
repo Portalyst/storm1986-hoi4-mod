@@ -6,7 +6,7 @@ state={
 	state_category = tiny_island
 
 	history={
-		owner = EUR
+		owner = FRA
 		add_core_of = FIJ
 		buildings = {
 			infrastructure = 2

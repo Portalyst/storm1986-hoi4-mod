@@ -7,7 +7,7 @@ state={
 	state_category = rural
 
 	history={
-		owner = EUR
+		owner = FRA
 		add_core_of = CMR
 		victory_points = {
 			2080 1

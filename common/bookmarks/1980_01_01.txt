@@ -4,7 +4,7 @@ bookmarks = {
 		desc = "EU_1980_BOOKMARK_DESC"
 		date = 1980.1.1.12
 		picture = "GFX_select_date_1936"
-		default_country = "EUR"
+		default_country = "FRA"
 		default = yes
 
 		filters = { continent }
@@ -25,7 +25,7 @@ bookmarks = {
 			history = "EU_1980_GER_DESC"
 			ideology = democratic
 		}
-		"EUR" = {
+		"FRA" = {
 			history = "EU_1980_EU_DESC"
 			ideology = democratic
 		}

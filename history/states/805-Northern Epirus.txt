@@ -13,7 +13,7 @@ state={
 	state_category = pastoral
 
 	history= {
-		owner = EUR
+		owner = FRA
 		set_demilitarized_zone = yes
 		victory_points = {
 			914 1
@@ -24,8 +24,8 @@ state={
 		add_core_of = ALB
 		add_claim_by = GRE
 		1939.4.12 = {
-			owner = EUR
-			controller = EUR
+			owner = FRA
+			controller = FRA
 			remove_claim_by = ITA
 		}
 	}

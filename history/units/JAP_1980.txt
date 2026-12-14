@@ -53,7 +53,7 @@ division_template = {
 
 units = {
 
-	# State 293 (STATE_293) - border with EUR
+	# State 293 (STATE_293) - border with FRA (EU)
 	division = {
 		location = 1920
 		division_template = "Hohei Shidan"
@@ -65,14 +65,14 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 294 (STATE_294) - border with EUR
+	# State 294 (STATE_294) - border with FRA (EU)
 	division = {
 		location = 4993
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
 
-	# State 295 (STATE_295) - border with EUR
+	# State 295 (STATE_295) - border with FRA (EU)
 	division = {
 		location = 5117
 		division_template = "Hohei Shidan"
@@ -205,14 +205,14 @@ units = {
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
-	# State 548 (STATE_548) - border with EUR
+	# State 548 (STATE_548) - border with FRA (EU)
 	division = {
 		location = 7133
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
 
-	# State 550 (STATE_550) - border with EUR
+	# State 550 (STATE_550) - border with FRA (EU)
 	division = {
 		location = 5017
 		division_template = "Hohei Shidan"
@@ -313,7 +313,7 @@ units = {
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
-	# State 659 (STATE_659) - border with EUR
+	# State 659 (STATE_659) - border with FRA (EU)
 	division = {
 		location = 4976
 		division_template = "Hohei Shidan"
@@ -509,21 +509,21 @@ units = {
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
-	# State 839 (STATE_839) - border with EUR
+	# State 839 (STATE_839) - border with FRA (EU)
 	division = {
 		location = 2009
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
 
-	# State 840 (STATE_840) - border with EUR
+	# State 840 (STATE_840) - border with FRA (EU)
 	division = {
 		location = 4954
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
 
-	# State 841 (STATE_841) - border with EUR
+	# State 841 (STATE_841) - border with FRA (EU)
 	division = {
 		location = 1984
 		division_template = "Hohei Shidan"
@@ -535,7 +535,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 884 (STATE_884) - border with EUR
+	# State 884 (STATE_884) - border with FRA (EU)
 	division = {
 		location = 2096
 		division_template = "Hohei Shidan"
@@ -552,7 +552,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 888 (STATE_888) - border with EUR
+	# State 888 (STATE_888) - border with FRA (EU)
 	division = {
 		location = 8016
 		division_template = "Hohei Shidan"
@@ -564,7 +564,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 890 (STATE_890) - border with EUR
+	# State 890 (STATE_890) - border with FRA (EU)
 	division = {
 		location = 1181
 		division_template = "Hohei Shidan"
@@ -629,7 +629,7 @@ units = {
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
-	# State 1015 (STATE_1015) - border with EUR
+	# State 1015 (STATE_1015) - border with FRA (EU)
 	division = {
 		location = 2018
 		division_template = "Hohei Shidan"
@@ -641,7 +641,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 1016 (STATE_1016) - border with EUR
+	# State 1016 (STATE_1016) - border with FRA (EU)
 	division = {
 		location = 2059
 		division_template = "Hohei Shidan"
@@ -680,14 +680,14 @@ units = {
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
-	# State 1060 (STATE_1060) - border with EUR
+	# State 1060 (STATE_1060) - border with FRA (EU)
 	division = {
 		location = 13376
 		division_template = "Hohei Shidan"
 		start_experience_factor = 0.3
 	}
 
-	# State 1061 (STATE_1061) - border with EUR
+	# State 1061 (STATE_1061) - border with FRA (EU)
 	division = {
 		location = 1291
 		division_template = "Hohei Shidan"
@@ -699,7 +699,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 1064 (STATE_1064) - border with EUR
+	# State 1064 (STATE_1064) - border with FRA (EU)
 	division = {
 		location = 12215
 		division_template = "Hohei Shidan"

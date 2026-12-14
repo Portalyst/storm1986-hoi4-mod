@@ -5,7 +5,7 @@ state = {
 	state_category = rural
 
 	history = {
-		owner = EUR
+		owner = FRA
 		add_core_of = SUD
 		set_demilitarized_zone = yes
 		victory_points = {

@@ -8,7 +8,7 @@ state = {
 
 	history = {
 
-		owner = EUR
+		owner = FRA
 		add_core_of = VAN
 
 		victory_points = {

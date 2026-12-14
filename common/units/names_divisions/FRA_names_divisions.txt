@@ -1,7 +1,7 @@
-EUR_INF_01 = {
+FRA_EU_INF_01 = {
 	name = "Infantry Division"
 
-	for_countries = { EUR }
+	for_countries = { FRA }
 
 	can_use = { always = yes }
 
@@ -10,10 +10,10 @@ EUR_INF_01 = {
 	fallback_name = "%d Infantry Division"
 }
 
-EUR_CAV_01 = {
+FRA_EU_CAV_01 = {
 	name = "Cavalry Division"
 
-	for_countries = { EUR }
+	for_countries = { FRA }
 
 	can_use = { always = yes }
 

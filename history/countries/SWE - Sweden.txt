@@ -811,4 +811,4 @@ if = {
 	}
 }
 # Швеция независима, но состоит во фракции ЕС
-add_to_faction = EUR
+add_to_faction = FRA

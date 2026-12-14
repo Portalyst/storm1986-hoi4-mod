@@ -1,6 +1,6 @@
 ##### 1980 Soviet Border OOB #####
 # Basic infantry and cavalry divisions deployed along the SOV land border.
-# Western/southern border provinces (GER/EUR/SWE): 1 infantry, with a few random cavalry divisions left.
+# Western/southern border provinces (GER/EU(FRA)/SWE): 1 infantry, with a few random cavalry divisions left.
 # Eastern border provinces (JAP): 1 infantry.
 
 division_template = {
@@ -183,7 +183,7 @@ units = {
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.3
 	}
-	# State 148 (STATE_148) - border with EUR, SWE
+	# State 148 (STATE_148) - border with FRA (EU), SWE
 	division = {
 		location = 167
 		division_template = "Strelkovaya Diviziya"
@@ -256,7 +256,7 @@ units = {
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.3
 	}
-	# State 344 (STATE_344) - border with EUR
+	# State 344 (STATE_344) - border with FRA (EU)
 	division = {
 		location = 806
 		division_template = "Strelkovaya Diviziya"
@@ -272,7 +272,7 @@ units = {
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.3
 	}
-	# State 350 (STATE_350) - border with EUR
+	# State 350 (STATE_350) - border with FRA (EU)
 	division = {
 		location = 9823
 		division_template = "Strelkovaya Diviziya"
@@ -304,7 +304,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 352 (STATE_352) - border with EUR
+	# State 352 (STATE_352) - border with FRA (EU)
 	division = {
 		location = 1463
 		division_template = "Strelkovaya Diviziya"
@@ -352,7 +352,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 413 (STATE_413) - border with EUR
+	# State 413 (STATE_413) - border with FRA (EU)
 	division = {
 		location = 5005
 		division_template = "Strelkovaya Diviziya"
@@ -363,13 +363,13 @@ units = {
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.3
 	}
-	# State 419 (STATE_419) - border with EUR
+	# State 419 (STATE_419) - border with FRA (EU)
 	division = {
 		location = 1822
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.3
 	}
-	# State 421 (STATE_421) - border with EUR
+	# State 421 (STATE_421) - border with FRA (EU)
 	division = {
 		location = 829
 		division_template = "Strelkovaya Diviziya"
@@ -495,7 +495,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 722 (STATE_722) - border with EUR
+	# State 722 (STATE_722) - border with FRA (EU)
 	division = {
 		location = 6183
 		division_template = "Strelkovaya Diviziya"
@@ -667,7 +667,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-	# State 1001 (STATE_1001) - border with EUR
+	# State 1001 (STATE_1001) - border with FRA (EU)
 	division = {
 		location = 4943
 		division_template = "Strelkovaya Diviziya"

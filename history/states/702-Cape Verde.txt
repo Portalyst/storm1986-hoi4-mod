@@ -7,7 +7,7 @@ state = {
 
 	history = { 
 
-		owner = EUR
+		owner = FRA
 		add_core_of = CBV
 
 		victory_points = {

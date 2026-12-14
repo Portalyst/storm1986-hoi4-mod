@@ -32,38 +32,25 @@ set_technology = {
 add_equipment_to_stockpile = {
 	type = infantry_equipment_1
 	amount = 120000
-	producer = EUR
+	producer = FRA
 }
 
 add_equipment_to_stockpile = {
 	type = support_equipment_1
 	amount = 5000
-	producer = EUR
+	producer = FRA
 }
 
 add_equipment_to_stockpile = {
 	type = artillery_equipment_1
 	amount = 4000
-	producer = EUR
+	producer = FRA
 }
 
 create_faction_from_template = faction_template_eu
 
-# Правитель: Леон Блюм
-recruit_character = FRA_leon_blum
-add_country_leader_role = {
-	character = FRA_leon_blum
-	promote_leader = yes
-	country_leader = {
-		expire = "1999.1.1.1"
-		ideology = socialism
-		traits = {
-			reluctant_interventionist
-			stout_defender
-		}
-	}
-}
+# Лидер по умолчанию (ванильный FRA) используется.
 
 1980.1.1 = {
-	set_oob = "EUR_1980"
+	set_oob = "FRA_1980"
 }

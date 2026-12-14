@@ -3,7 +3,7 @@ state={
 	name="STATE_678"
 
 	history={
-		owner = EUR
+		owner = FRA
 		set_demilitarized_zone = yes
 		buildings = {
 			infrastructure = 0

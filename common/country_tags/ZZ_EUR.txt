@@ -1,2 +1,0 @@
-# Новый тег мода: Европейский союз
-EUR = "countries/European Union.txt"

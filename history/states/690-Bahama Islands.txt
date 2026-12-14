@@ -7,7 +7,7 @@ state={
 
 	history={
 		add_core_of = BAH
-		owner = EUR
+		owner = FRA
 		victory_points = {
 			10254 1
 		}

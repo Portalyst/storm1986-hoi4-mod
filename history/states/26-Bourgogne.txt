@@ -11,7 +11,7 @@ state={
 	state_category = town
 
 	history={
-		owner = EUR
+		owner = FRA
 		victory_points = {
 			3594 3 
 		}

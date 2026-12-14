@@ -1,11 +1,11 @@
-##### 1980 EUR OOB #####
+##### 1980 FRA (European Union) OOB #####
 # Border divisions: 1 infantry per non-demilitarized land border province.
 # The GER border is a demilitarized zone, so no divisions are stationed there.
 # Port guards: infantry divisions in Spain, France and the UK.
 
 division_template = {
 	name = "Division d'Infanterie"
-	division_names_group = EUR_INF_01
+	division_names_group = FRA_EU_INF_01
 
 	regiments = {
 		infantry = { x = 0 y = 0 }
@@ -26,7 +26,7 @@ division_template = {
 
 division_template = {
 	name = "Division de Cavalerie"
-	division_names_group = EUR_CAV_01
+	division_names_group = FRA_EU_CAV_01
 
 	regiments = {
 		cavalry = { x = 0 y = 0 }
@@ -174,52 +174,8 @@ units = {
 		start_equipment_factor = 1.0
 	}
 
-	# State 658 (STATE_658) - border with JAP
-	division = {
-		location = 2048
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-	division = {
-		location = 7960
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-	division = {
-		location = 10904
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-
 	# State 676 (STATE_676) - border with SOV
-	division = {
-		location = 5014
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-	division = {
-		location = 6826
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-	division = {
-		location = 10793
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-	division = {
-		location = 10811
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-
+	
 	# State 677 (STATE_677) - border with SOV
 	division = {
 		location = 7671
@@ -229,20 +185,6 @@ units = {
 	}
 	division = {
 		location = 12473
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-
-	# State 678 (STATE_678) - border with JAP
-	division = {
-		location = 8118
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-	division = {
-		location = 12740
 		division_template = "Division d'Infanterie"
 		start_experience_factor = 0.3
 		start_equipment_factor = 1.0
@@ -277,34 +219,6 @@ units = {
 	# State 799 (STATE_799) - border with SOV
 	division = {
 		location = 12029
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-
-	# State 856 (STATE_856) - border with JAP
-	division = {
-		location = 8073
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-
-	# State 858 (STATE_858) - border with JAP
-	division = {
-		location = 5006
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-	division = {
-		location = 8030
-		division_template = "Division d'Infanterie"
-		start_experience_factor = 0.3
-		start_equipment_factor = 1.0
-	}
-	division = {
-		location = 12768
 		division_template = "Division d'Infanterie"
 		start_experience_factor = 0.3
 		start_equipment_factor = 1.0

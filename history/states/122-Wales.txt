@@ -13,7 +13,7 @@ state= {
 
 	history=
 	{
-		owner = EUR
+		owner = FRA
 		victory_points = {
 			407 3 #Swansea
 		}

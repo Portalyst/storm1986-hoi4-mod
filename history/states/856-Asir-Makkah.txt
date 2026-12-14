@@ -4,7 +4,7 @@ state= {
 	
 	history = {
 
-		owner = EUR
+		owner = FRA
 		add_core_of	= SAU
 		set_demilitarized_zone = yes
 
