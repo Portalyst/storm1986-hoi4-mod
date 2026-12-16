@@ -1,0 +1,16 @@
+characters = {
+	FRA_simone_veil = {
+		name = FRA_simone_veil
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_FRA_simone_veil"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1999.1.1.1"
+			traits = { FRA_simone_veil_holocaust_survivor }
+			id = -1
+		}
+	}
+}

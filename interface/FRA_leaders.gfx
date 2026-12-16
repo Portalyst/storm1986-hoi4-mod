@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_FRA_simone_veil"
+		texturefile = "gfx/leaders/FRA/Simone_Veil_FRA.dds"
+	}
+}

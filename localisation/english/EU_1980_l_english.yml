@@ -45,3 +45,13 @@
  SOV_communism: "Symbiosis of Soviet Republics"
  SOV_communism_DEF: "the Symbiosis of Soviet Republics"
  SOV_communism_ADJ: "Soviet"
+ BM_HISTORY_TITLE: "Brief History"
+ superpowers: "Superpowers"
+ forgotten: "Forgotten Nations"
+ EU_1980_BRA_DESC: "Brazil. A forgotten nation on the edge of a world already divided by the superpowers."
+ EU_1980_SWE_DESC: "Sweden. A forgotten nation trying to survive in the shadow of greater powers."
+ EU_1980_UNPLAYABLE_DESC: "This country is not playable in this scenario."
+
+ FRA_simone_veil: "Simone Veil"
+ FRA_simone_veil_holocaust_survivor: "Holocaust Survivor"
+ FRA_simone_veil_holocaust_survivor_desc: "Having survived the Holocaust, Simone Veil dedicated herself to rebuilding Europe and defending freedom."

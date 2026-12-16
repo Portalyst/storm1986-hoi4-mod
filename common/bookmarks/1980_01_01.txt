@@ -7,8 +7,6 @@ bookmarks = {
 		default_country = "FRA"
 		default = yes
 
-		filters = { continent }
-
 		"USA" = {
 			history = "EU_1980_USA_DESC"
 			ideology = democratic
@@ -29,5 +27,27 @@ bookmarks = {
 			history = "EU_1980_EU_DESC"
 			ideology = democratic
 		}
+
+		"BRA" = {
+			minor = yes
+			history = "EU_1980_BRA_DESC"
+			ideology = neutrality
+		}
+		"SWE" = {
+			minor = yes
+			history = "EU_1980_SWE_DESC"
+			ideology = democratic
+		}
+
+		# South America (except Mexico and Brazil) - not playable
+		"ARG" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
+		"BOL" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
+		"CHL" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
+		"COL" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
+		"ECU" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
+		"PAR" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
+		"PRU" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
+		"URG" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
+		"VEN" = { minor = yes available = { always = no } history = "EU_1980_UNPLAYABLE_DESC" ideology = neutrality }
 	}
 }

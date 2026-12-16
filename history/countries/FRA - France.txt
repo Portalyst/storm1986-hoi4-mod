@@ -49,7 +49,9 @@ add_equipment_to_stockpile = {
 
 create_faction_from_template = faction_template_eu
 
-# Лидер по умолчанию (ванильный FRA) используется.
+recruit_character = FRA_simone_veil
+
+# Правитель: Симона Вейль (Simone Veil)
 
 1980.1.1 = {
 	set_oob = "FRA_1980"
