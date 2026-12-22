@@ -1,0 +1,30 @@
+on_actions = {
+	# Япония под контролем США — показываем флаг американской марионетки
+	on_puppet = {
+		effect = {
+			IF = {
+				limit = {
+					original_tag = JAP
+					FROM = {
+						original_tag = USA
+					}
+				}
+				ROOT = {
+					set_cosmetic_tag = JAP_USA_puppet
+				}
+			}
+		}
+	}
+
+	# При обретении независимости возвращаем обычный флаг Японии
+	on_liberate = {
+		effect = {
+			IF = {
+				limit = {
+					original_tag = JAP
+				}
+				set_cosmetic_tag = JAP
+			}
+		}
+	}
+}

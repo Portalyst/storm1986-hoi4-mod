@@ -55,3 +55,11 @@
  FRA_simone_veil: "Симона Вейль"
  FRA_simone_veil_holocaust_survivor: "Переживщая холокост"
  FRA_simone_veil_holocaust_survivor_desc: "Пережив Холокост, Симона Вейль посвятила себя возрождению Европы и защите свободы."
+
+ FRA_restore_borders: "Восстановление границ"
+ FRA_restore_borders_desc: "Снять демилитаризацию со всех штатов под контролем Европейского союза."
+ FRA_preserve_treaties: "Сохранение договоров"
+ FRA_preserve_treaties_desc: "Сохранить действующие договорённости и получить 50 политической власти."
+
+ dummy_focus: "Заглушка"
+ dummy_focus_desc: "Фокус-заглушка для стран без собственного древа фокусов."

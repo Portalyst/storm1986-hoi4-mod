@@ -55,3 +55,11 @@
  FRA_simone_veil: "Simone Veil"
  FRA_simone_veil_holocaust_survivor: "Holocaust Survivor"
  FRA_simone_veil_holocaust_survivor_desc: "Having survived the Holocaust, Simone Veil dedicated herself to rebuilding Europe and defending freedom."
+
+ FRA_restore_borders: "Restore the Borders"
+ FRA_restore_borders_desc: "Remove the demilitarized status from every state under our control."
+ FRA_preserve_treaties: "Preserve the Treaties"
+ FRA_preserve_treaties_desc: "Uphold the existing agreements and gain 50 political power."
+
+ dummy_focus: "Placeholder"
+ dummy_focus_desc: "A focus placeholder for countries without a focus tree."

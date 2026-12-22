@@ -2442,4 +2442,12 @@ create_equipment_variant = {
 			autonomous_state = autonomy_puppet
 		}
 	}
+
+	# Флаг Японии как американской марионетки
+	IF = {
+		limit = {
+			is_puppet_of = USA
+		}
+		set_cosmetic_tag = JAP_USA_puppet
+	}
 }
